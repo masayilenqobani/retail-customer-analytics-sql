@@ -1,0 +1,9 @@
+[project]
+name = "retail-customer-analytics"
+version = "1.0.0"
+description = "SQL data model, cohort and RFM analytics, and churn prediction on the UCI Online Retail II data"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

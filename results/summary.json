@@ -1,0 +1,227 @@
+{
+  "row_counts": {
+    "customers": 5939,
+    "products": 4930,
+    "invoices": 48368,
+    "invoice_lines": 1027016
+  },
+  "data_quality": [
+    [
+      "raw invoice lines",
+      1067371
+    ],
+    [
+      "exact duplicate lines removed",
+      34335
+    ],
+    [
+      "bad-debt adjustment lines removed (invoice 'A...')",
+      6
+    ],
+    [
+      "zero-price lines and stock write-offs removed",
+      6014
+    ],
+    [
+      "lines kept",
+      1027016
+    ],
+    [
+      "  of which cancellation (return) lines",
+      19104
+    ],
+    [
+      "  of which lines without a customer ID",
+      229201
+    ],
+    [
+      "  of which fee / postage / voucher lines",
+      5762
+    ]
+  ],
+  "facts": {
+    "net_revenue_dec2009_nov2010": 9156117.0,
+    "net_revenue_dec2010_nov2011": 9330919.0,
+    "growth_pct": 1.9,
+    "returns_pct_of_gross": 3.65,
+    "peak_month": "2011-11",
+    "uk_share_of_revenue_pct": 83.51,
+    "countries": 41,
+    "cohorts_2010_mean_retention_month3_pct": 20.3,
+    "cohorts_2010_mean_retention_month12_pct": 16.6,
+    "revenue_share_top_customers": {
+      "top_1pct": 31.1,
+      "top_10pct": 63.2,
+      "top_20pct": 76.7
+    }
+  },
+  "segments": [
+    {
+      "segment": "Champions",
+      "customers": 1470,
+      "revenue": 11550325.2,
+      "median_recency_days": 16.0,
+      "median_orders": 10.0,
+      "share_of_customers_pct": 25.1,
+      "share_of_revenue_pct": 70.6
+    },
+    {
+      "segment": "Loyal",
+      "customers": 1225,
+      "revenue": 2443512.0,
+      "median_recency_days": 71.0,
+      "median_orders": 4.0,
+      "share_of_customers_pct": 20.9,
+      "share_of_revenue_pct": 14.9
+    },
+    {
+      "segment": "New and promising",
+      "customers": 440,
+      "revenue": 166657.0,
+      "median_recency_days": 25.0,
+      "median_orders": 1.0,
+      "share_of_customers_pct": 7.5,
+      "share_of_revenue_pct": 1.0
+    },
+    {
+      "segment": "Needs attention",
+      "customers": 375,
+      "revenue": 156362.8,
+      "median_recency_days": 96.0,
+      "median_orders": 1.0,
+      "share_of_customers_pct": 6.4,
+      "share_of_revenue_pct": 1.0
+    },
+    {
+      "segment": "At risk",
+      "customers": 815,
+      "revenue": 1517997.8,
+      "median_recency_days": 372.0,
+      "median_orders": 4.0,
+      "share_of_customers_pct": 13.9,
+      "share_of_revenue_pct": 9.3
+    },
+    {
+      "segment": "Hibernating",
+      "customers": 1527,
+      "revenue": 525180.7,
+      "median_recency_days": 432.0,
+      "median_orders": 1.0,
+      "share_of_customers_pct": 26.1,
+      "share_of_revenue_pct": 3.2
+    }
+  ],
+  "churn": {
+    "train_cutoffs": [
+      "2010-06-01",
+      "2010-09-01",
+      "2010-12-01",
+      "2011-03-01"
+    ],
+    "validation_cutoff": "2011-06-01",
+    "test_cutoff": "2011-09-01",
+    "horizon_days": 90,
+    "snapshots": [
+      {
+        "cutoff": "2010-06-01",
+        "customers": 2684,
+        "churn_rate_pct": 50.2
+      },
+      {
+        "cutoff": "2010-09-01",
+        "customers": 3299,
+        "churn_rate_pct": 41.6
+      },
+      {
+        "cutoff": "2010-12-01",
+        "customers": 4239,
+        "churn_rate_pct": 66.8
+      },
+      {
+        "cutoff": "2011-03-01",
+        "customers": 4260,
+        "churn_rate_pct": 63.1
+      },
+      {
+        "cutoff": "2011-06-01",
+        "customers": 4324,
+        "churn_rate_pct": 63.3
+      },
+      {
+        "cutoff": "2011-09-01",
+        "customers": 4324,
+        "churn_rate_pct": 50.4
+      }
+    ],
+    "validation": {
+      "Logistic regression": {
+        "roc_auc": 0.7987,
+        "pr_auc": 0.8503,
+        "captured_top10": 0.1458,
+        "lift_top10": 1.4578,
+        "captured_top20": 0.2832,
+        "lift_top20": 1.4158,
+        "brier": 0.1689
+      },
+      "Gradient boosting": {
+        "roc_auc": 0.7929,
+        "pr_auc": 0.8386,
+        "captured_top10": 0.1381,
+        "lift_top10": 1.3811,
+        "captured_top20": 0.2755,
+        "lift_top20": 1.3774,
+        "brier": 0.1698
+      },
+      "Recency only (baseline)": {
+        "roc_auc": 0.7458,
+        "pr_auc": 0.8163,
+        "captured_top10": 0.137,
+        "lift_top10": 1.3701,
+        "captured_top20": 0.2737,
+        "lift_top20": 1.3683
+      }
+    },
+    "selected": "Logistic regression",
+    "test": {
+      "Logistic regression": {
+        "roc_auc": 0.7607,
+        "pr_auc": 0.7292,
+        "captured_top10": 0.1607,
+        "lift_top10": 1.607,
+        "captured_top20": 0.3017,
+        "lift_top20": 1.5083,
+        "churned_value_captured_top20": 0.1408,
+        "brier": 0.2129
+      },
+      "Gradient boosting": {
+        "roc_auc": 0.7571,
+        "pr_auc": 0.7165,
+        "captured_top10": 0.1547,
+        "lift_top10": 1.5473,
+        "captured_top20": 0.3012,
+        "lift_top20": 1.506,
+        "churned_value_captured_top20": 0.2103,
+        "brier": 0.2122
+      },
+      "Recency only (baseline)": {
+        "roc_auc": 0.7084,
+        "pr_auc": 0.6799,
+        "captured_top10": 0.1469,
+        "lift_top10": 1.4692,
+        "captured_top20": 0.2842,
+        "lift_top20": 1.421,
+        "churned_value_captured_top20": 0.1633
+      },
+      "Logistic regression, ranked by value at risk": {
+        "roc_auc": 0.3809,
+        "pr_auc": 0.4325,
+        "captured_top10": 0.0735,
+        "lift_top10": 0.7346,
+        "captured_top20": 0.1423,
+        "lift_top20": 0.7117,
+        "churned_value_captured_top20": 0.532
+      }
+    }
+  },
+  "runtime_s": 335.3
+}

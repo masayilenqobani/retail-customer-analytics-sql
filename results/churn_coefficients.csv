@@ -1,0 +1,15 @@
+,standardised_coefficient
+log_gross_value,-1.195
+orders,-0.562
+log_value_prev_90d,-0.173
+log_value_last_90d,-0.153
+orders_last_90d,-0.146
+recency_days,-0.141
+orders_per_month,-0.062
+avg_products_per_order,-0.049
+value_trend,-0.009
+is_uk,0.031
+return_ratio,0.034
+overdue_ratio,0.349
+tenure_days,0.478
+log_avg_order_value,0.572

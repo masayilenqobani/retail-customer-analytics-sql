@@ -1,0 +1,7 @@
+segment,customers,revenue,median_recency_days,median_orders,share_of_customers_pct,share_of_revenue_pct
+Champions,1470,11550325.2,16.0,10.0,25.1,70.6
+Loyal,1225,2443512.0,71.0,4.0,20.9,14.9
+New and promising,440,166657.0,25.0,1.0,7.5,1.0
+Needs attention,375,156362.8,96.0,1.0,6.4,1.0
+At risk,815,1517997.8,372.0,4.0,13.9,9.3
+Hibernating,1527,525180.7,432.0,1.0,26.1,3.2

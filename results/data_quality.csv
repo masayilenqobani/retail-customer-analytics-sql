@@ -1,0 +1,9 @@
+step,rows
+raw invoice lines,1067371
+exact duplicate lines removed,34335
+bad-debt adjustment lines removed (invoice 'A...'),6
+zero-price lines and stock write-offs removed,6014
+lines kept,1027016
+  of which cancellation (return) lines,19104
+  of which lines without a customer ID,229201
+  of which fee / postage / voucher lines,5762
