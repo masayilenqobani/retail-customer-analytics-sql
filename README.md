@@ -4,6 +4,8 @@ Two years of real transactions from a UK online gift wholesaler: 1,067,371 invoi
 
 **raw workbook → cleaning rules with an audit trail → normalised SQLite database → SQL analytics → customer segments → churn model validated on a later period**
 
+**Full write-up:** [technical report (PDF)](docs/Retail_Customer_Analytics_Report.pdf), also as a [Word document](docs/Retail_Customer_Analytics_Report.docx).
+
 **Highlights**
 
 - **Data engineering.** 1,067,371 raw lines become 1,027,016 clean lines in a four-table schema with primary keys, foreign keys and CHECK constraints. Every cleaning rule is counted, and the foreign-key check passes.
@@ -143,6 +145,7 @@ retail/
   plots.py        figures
 run_pipeline.py   end-to-end study
 results/          query outputs (CSV), churn metrics, summary.json, figures
+docs/             technical report (PDF and Word)
 tests/            pytest suite
 ```
 
